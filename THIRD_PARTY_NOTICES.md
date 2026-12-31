@@ -3,9 +3,9 @@
 VidaSis uses the software and fonts below. Each keeps its own licence. This file is made by `npm run notices`.
 
 - **Skia**, the drawing engine inside @napi-rs/canvas: BSD 3-Clause, Copyright (c) 2011 Google Inc. https://skia.org
-- **FFmpeg** is a separate program that VidaSis runs. The Windows app includes it in `resources/app/tools/ffmpeg`, with its licence (GNU GPL version 3) and the address of its source code. The other downloads do not include it. https://www.ffmpeg.org/legal.html
-- **whisper.cpp** (MIT, Copyright (c) 2023-2026 The ggml authors) is a separate program for captions on this computer. The Windows app includes it in `resources/app/tools/whisper`, built with Zig (MIT), LLVM libc++ (Apache 2.0 with LLVM exception) and mingw-w64 (public domain and permissive licences). The voice models are OpenAI Whisper (MIT, Copyright (c) 2022 OpenAI). The person downloads them from https://huggingface.co/ggerganov/whisper.cpp
-- **Electron** (MIT) and **Chromium** (BSD and others) make the window of the Windows app. Their licences are in the program folder: LICENSE.electron.txt and LICENSES.chromium.html. https://www.electronjs.org
+- **FFmpeg** is a separate program that VidaSis runs. The Windows and Mac apps include it in `resources/app/tools/ffmpeg`, with its licence (GNU GPL version 3) and the address of its source code. The other downloads do not include it. https://www.ffmpeg.org/legal.html
+- **whisper.cpp** (MIT, Copyright (c) 2023-2026 The ggml authors) is a separate program for captions on this computer. The Windows and Mac apps include it in `resources/app/tools/whisper`. The Windows one is built with Zig (MIT), LLVM libc++ (Apache 2.0 with LLVM exception) and mingw-w64 (public domain and permissive licences). The voice models are OpenAI Whisper (MIT, Copyright (c) 2022 OpenAI). The person downloads them from https://huggingface.co/ggerganov/whisper.cpp
+- **Electron** (MIT) and **Chromium** (BSD and others) make the window of the app. On Windows, their licences are in the program folder: LICENSE.electron.txt and LICENSES.chromium.html. https://www.electronjs.org
 - **Node.js** (MIT) is part of Electron. The other downloads do not include it unless they have a `tools/node` folder. https://nodejs.org
 
 ## @anthropic-ai/sdk 1.25.0

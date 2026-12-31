@@ -6,7 +6,9 @@ A free video editor for Windows that stays on your computer. Cut your video, add
 
 **[Download VidaSis for Windows](https://github.com/elronnaranja/vidasis-app/releases/latest)** (Windows 10 or 11, 64-bit)
 
-This is a beta. Keep your original files, and [tell me what does not work](https://github.com/elronnaranja/vidasis-app/issues).
+See it first: [elronnaranja.com/vidasis-app](https://elronnaranja.com/vidasis-app/). A Mac version is in testing.
+
+This is a beta. Keep your original files, and [tell me what does not work](https://elronnaranja.com/vidasis-app/#feedback). You can also [open an issue](https://github.com/elronnaranja/vidasis-app/issues).
 
 ## Install
 
@@ -17,8 +19,12 @@ This is a beta. Keep your original files, and [tell me what does not work](https
 To check your download, compare its SHA-256 with the one in the release:
 
 ```powershell
-Get-FileHash "$HOME\Downloads\VidaSis-Setup-0.1.0-beta.exe"
+Get-FileHash "$HOME\Downloads\VidaSis-Setup-0.1.1-beta.exe"
 ```
+
+## Update
+
+VidaSis tells you when a new version is ready. Click **Update VidaSis**. It closes, updates and opens again. Your projects stay. Version 0.1.0 cannot do this yet: download the new setup file one time and open it.
 
 ## What it does
 

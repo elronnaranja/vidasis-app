@@ -1,8 +1,12 @@
 # Privacy and keys
 
-**Without AI, nothing leaves this computer.** VidaSis has no account, no tracking and no update check. Its server listens on 127.0.0.1 only. Other websites cannot reach it, and the Windows app answers only its own window. Programs that you run yourself under your Windows account, such as Claude Code or Codex, can use it: that is how they edit with you.
+**Without AI, your videos, words and projects never leave this computer.** VidaSis has no account and no tracking. Its server listens on 127.0.0.1 only. Other websites cannot reach it, and the app answers only its own window. Programs that you run yourself under your own account, such as Claude Code or Codex, can use it: that is how they edit with you.
 
 **Claude Code or Codex** is a separate program. When you use it on a project, that program sends what it reads (the transcript, clip times and settings) to its own company, under your account there.
+
+**Updates.** While it is open, the app asks github.com a few times a day if a newer version is there. That is a normal download of one small file. It says nothing about you or your videos. VidaSis downloads an update only when you click it, and checks the file before it installs.
+
+**Send feedback** opens the VidaSis page in your browser with the version number and Windows or Mac filled in. It sends only what you type there.
 
 ## What AI sends, and when
 
@@ -24,7 +28,7 @@ You pay the company directly for what you use. VidaSis shows the tokens it repor
 ## Where keys are kept
 
 - **Until VidaSis closes:** in memory only. This is the default.
-- **Remember on this computer:** on Windows, encrypted for your Windows account. On a Mac, in the Keychain (not tested yet).
+- **Remember on this computer:** on Windows, encrypted for your Windows account. On a Mac, in the Keychain.
 - **From Windows itself:** VidaSis also uses a key that you set as an environment variable (`ANTHROPIC_API_KEY`, `GROQ_API_KEY`, `ELEVENLABS_API_KEY`).
 - **In a `.env` file** (only when you run the source code): plain text. Anyone who can read the folder can read the key. Use it only if you must.
 

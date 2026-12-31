@@ -22,9 +22,9 @@
 - **The pointers named Planner, Cutter, Captions, Motion and Audio are editing roles.** One model fills several of them, one after another. Two move together only when two pieces of work really run at the same time.
 - **Undo** goes back to when you opened VidaSis. After you close it, your work is there, but the old steps are not.
 - **Space:** each project keeps a copy of your files plus previews. You can delete the `cache` folder of a project. VidaSis makes it again. Marked parts that you exported are in it too, so save a copy of those first.
-- **Windows may warn you** when you install it, because the setup file has no paid signature.
+- **Windows and macOS warn you** when you install it, because VidaSis has no paid signature.
 - **One window at a time** per projects folder. A second start opens the one that is running.
 
 ## Not tested yet
 
-macOS. The AI connections against the real Anthropic, Groq and ElevenLabs services: the tests use a stand-in server on this computer. Computers with 16 GB of memory.
+The Mac app is new and has had less testing than the Windows app. The AI connections against the real Anthropic, Groq and ElevenLabs services: the tests use a stand-in server on this computer. Computers with 16 GB of memory.
